@@ -29,7 +29,7 @@
   <img alt="tests" src="https://img.shields.io/badge/offline%20tests-24%20passing-success">
   <img alt="records" src="https://img.shields.io/badge/生产样本-8090%20行-orange">
   <img alt="data" src="https://img.shields.io/badge/data-PandaData-ff69b4">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-lightgrey">
+  <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-lightgrey">
 </p>
 
 ---
@@ -159,4 +159,10 @@ run({"start_date": "20250101", "end_date": "20250630"},
 
 > **Community Project，未经 QuantSkills 官方审核。** 仅量化研究与教育示例，**不构成投资建议**。
 
-License: **MIT**
+License: **GPL-3.0-only**
+
+## 许可与维护
+
+本版本整体按 [GPL-3.0-only](LICENSE) 分发。原有 MIT 代码的版权和许可声明见 [NOTICE.md](NOTICE.md)。第三方数据仍遵循来源方的使用条款。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+Cursor、Claude Code、Codex、Hermes 和 OpenClaw 共用根目录 [SKILL.md](SKILL.md)。请保留完整目录，按 [加载说明](agents/portable-loader.md) 从仓库根目录运行。
