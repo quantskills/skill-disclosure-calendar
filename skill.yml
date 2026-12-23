@@ -3,9 +3,10 @@ metadata:
   organization: QuantSkills
   organization_url: https://github.com/quantskills
   repository: skill-disclosure-calendar
+  repository_url: https://github.com/quantskills/skill-disclosure-calendar
   project_type: skill
   collection: corporate-action
-  license: MIT
+  license: GPL-3.0-only
   status: community-project
   maintainer: pandaAI-homework
 
@@ -34,6 +35,8 @@ runtimes:
   claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
   codex:       { declaration: SKILL.md, invoke: cli }
   cursor:      { declaration: SKILL.md, invoke: cli }
+  hermes:      { declaration: SKILL.md, invoke: cli }
+  openclaw:    { declaration: SKILL.md, invoke: cli }
 
 known_limitations:
   - 预告/快报无日期窗，按 (symbol, end_date) 对齐；同时双齐样本稀疏
